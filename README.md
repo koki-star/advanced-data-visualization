@@ -39,13 +39,34 @@ I chose the stock market dataset because it is suitable for showing how prices c
 
 The bubble chart shows the relationship between sales and profit. The size of each bubble represents quantity, and colors represent different product categories.
 
+<details>
+<summary>Click to view Bubble Chart</summary>
+
+![Bubble Chart](screenshots/bubble-chart.png)
+
+</details>
+
 ### 2. Funnel Chart
 
 The funnel chart shows how the data decreases from total sales to positive profit and then to high-profit records. It helps visualize how many records remain at each stage.
 
+<details>
+<summary>Click to view Funnel Chart</summary>
+
+![Funnel Chart](screenshots/funnel-chart.png)
+
+</details>
+
 ### 3. Candlestick Chart
 
 The candlestick chart shows stock price movement over time. Since the dataset only had open and close values, the high and low values were created from those columns to build the chart.
+
+<details>
+<summary>Click to view Candlestick Chart</summary>
+
+![Candlestick Chart](screenshots/candlestick-chart.png)
+
+</details>
 
 ---
 
